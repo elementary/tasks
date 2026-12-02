@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: io.elementary.reminders\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-04-15 19:55+0000\n"
-"PO-Revision-Date: 2026-11-26 20:05+0000\n"
+"PO-Revision-Date: 2026-12-03 15:59+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/tasks/tasks/"
 "hy/>\n"
@@ -58,7 +58,7 @@ msgstr "Նոր ցանկ"
 #: src/MainWindow.vala:297
 #, c-format
 msgid "Delete “%s”?"
-msgstr "Ջնջե՞լ «%s»-ը"
+msgstr "Ջնջե՞լ «%s»-ը?"
 
 #: src/MainWindow.vala:298
 msgid ""
