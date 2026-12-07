@@ -1,7 +1,7 @@
 project(
     'io.elementary.tasks', 'vala', 'c',
     meson_version: '>= 0.57',
-    version: '6.3.3'
+    version: '8.0.0'
 )
 
 gnome = import('gnome')
