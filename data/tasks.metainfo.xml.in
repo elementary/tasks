@@ -54,6 +54,21 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
+    <release version="8.0.0" date="2026-12-07" urgency="medium">
+      <description>
+        <p>Improvements:</p>
+        <ul>
+          <li>Updated translations</li>
+        </ul>
+      </description>
+      <issues>
+        <issue url="https://github.com/elementary/tasks/issues/317">Port Tasks to GTK4</issue>
+        <issue url="https://github.com/elementary/tasks/issues/184">Odin: Fix Design Issues</issue>
+        <issue url="https://github.com/elementary/tasks/issues/253">Title field becomes invisible if left empty</issue>
+        <issue url="https://github.com/elementary/tasks/issues/325">Task Entry Design</issue>
+      </issues>
+    </release>
+
     <release version="6.3.3" date="2024-07-18" urgency="medium">
       <description>
         <p>Improvements:</p>
