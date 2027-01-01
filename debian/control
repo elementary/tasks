@@ -23,3 +23,6 @@ Package: io.elementary.tasks
 Architecture: any
 Depends: ${misc:Depends}, ${shlibs:Depends}
 Description: Create and track the progress of tasks
+ Designed and built to help manage all of your tasks and reminders.
+ Create and complete tasks, manage lists and sync them across your
+ machines using CalDAV.
