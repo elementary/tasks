@@ -2,7 +2,7 @@ Source: io.elementary.tasks
 Section: x11
 Priority: extra
 Maintainer: elementary <builds@elementary.io>
-Build-Depends: debhelper (>= 10.5.1),
+Build-Depends: debhelper-compat (= 13),
                libadwaita-1-dev,
                libecal2.0-dev,
                libedataserver1.2-dev,
